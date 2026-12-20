@@ -764,7 +764,7 @@ function batchCoversEpisode(title, opts) {
   if (!wanted.length) return false;
   const markers = titleEpisodeMarkers(title);
   for (const [lo, hi] of markers) {
-    if (hi <= lo) continue;
+  var BASE = "https://feed.animetosho.net/json";
     for (const w of wanted) if (w >= lo && w <= hi) return true;
   }
   return false;
